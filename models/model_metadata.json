@@ -1,0 +1,271 @@
+{
+  "best_model": "XGBoost",
+  "cv_r2_log": 0.9165,
+  "test_r2_cr": 0.9141,
+  "test_mae_cr": 0.2803,
+  "num_features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "luxury_score",
+    "area_per_bedroom",
+    "bath_bed_ratio",
+    "is_verified",
+    "latitude_clean",
+    "longitude_clean"
+  ],
+  "cat_features": [
+    "sector_grouped",
+    "area_type"
+  ],
+  "sectors": [
+    "Gwal Pahari",
+    "Nirvana Country",
+    "Other",
+    "Sector 102",
+    "Sector 103",
+    "Sector 104",
+    "Sector 106",
+    "Sector 107",
+    "Sector 108",
+    "Sector 109",
+    "Sector 112",
+    "Sector 113",
+    "Sector 1A IMT Manesar",
+    "Sector 37C",
+    "Sector 37D",
+    "Sector 48",
+    "Sector 49",
+    "Sector 56",
+    "Sector 58",
+    "Sector 59",
+    "Sector 60",
+    "Sector 61",
+    "Sector 62",
+    "Sector 65",
+    "Sector 66",
+    "Sector 67",
+    "Sector 68",
+    "Sector 69",
+    "Sector 70",
+    "Sector 71",
+    "Sector 72",
+    "Sector 76",
+    "Sector 79",
+    "Sector 81",
+    "Sector 82",
+    "Sector 82A",
+    "Sector 83",
+    "Sector 85",
+    "Sector 86",
+    "Sector 88A",
+    "Sector 89",
+    "Sector 90",
+    "Sector 92",
+    "Sector 93",
+    "Sector 95A",
+    "Sector 99",
+    "Sector-33 Sohna",
+    "Sohna"
+  ],
+  "area_types": [
+    "builtup",
+    "carpet",
+    "super_builtup",
+    "unknown"
+  ],
+  "sector_coords": {
+    "Gwal Pahari": {
+      "latitude_clean": 28.435801,
+      "longitude_clean": 77.137503
+    },
+    "Nirvana Country": {
+      "latitude_clean": 28.414343,
+      "longitude_clean": 77.060679
+    },
+    "Other": {
+      "latitude_clean": 28.423332,
+      "longitude_clean": 77.017867
+    },
+    "Sector 102": {
+      "latitude_clean": 28.474673,
+      "longitude_clean": 76.970021
+    },
+    "Sector 103": {
+      "latitude_clean": 28.496965,
+      "longitude_clean": 76.981586
+    },
+    "Sector 104": {
+      "latitude_clean": 28.483159,
+      "longitude_clean": 76.993502
+    },
+    "Sector 106": {
+      "latitude_clean": 28.506262,
+      "longitude_clean": 76.9905
+    },
+    "Sector 107": {
+      "latitude_clean": 28.513943,
+      "longitude_clean": 76.973367
+    },
+    "Sector 108": {
+      "latitude_clean": 28.5167,
+      "longitude_clean": 76.994836
+    },
+    "Sector 109": {
+      "latitude_clean": 28.51545,
+      "longitude_clean": 77.00358
+    },
+    "Sector 112": {
+      "latitude_clean": 28.518478,
+      "longitude_clean": 77.015147
+    },
+    "Sector 113": {
+      "latitude_clean": 28.526306,
+      "longitude_clean": 77.023794
+    },
+    "Sector 1A IMT Manesar": {
+      "latitude_clean": 28.354535,
+      "longitude_clean": 76.947947
+    },
+    "Sector 37C": {
+      "latitude_clean": 28.450914,
+      "longitude_clean": 76.985625
+    },
+    "Sector 37D": {
+      "latitude_clean": 28.447425,
+      "longitude_clean": 76.969902
+    },
+    "Sector 48": {
+      "latitude_clean": 28.423268,
+      "longitude_clean": 77.033452
+    },
+    "Sector 49": {
+      "latitude_clean": 28.404085,
+      "longitude_clean": 77.04577
+    },
+    "Sector 56": {
+      "latitude_clean": 28.427264,
+      "longitude_clean": 77.100714
+    },
+    "Sector 58": {
+      "latitude_clean": 28.413419,
+      "longitude_clean": 77.112564
+    },
+    "Sector 59": {
+      "latitude_clean": 28.408844,
+      "longitude_clean": 77.106031
+    },
+    "Sector 60": {
+      "latitude_clean": 28.399813,
+      "longitude_clean": 77.096376
+    },
+    "Sector 61": {
+      "latitude_clean": 28.409197,
+      "longitude_clean": 77.097181
+    },
+    "Sector 62": {
+      "latitude_clean": 28.404521,
+      "longitude_clean": 77.089016
+    },
+    "Sector 65": {
+      "latitude_clean": 28.404172,
+      "longitude_clean": 77.066003
+    },
+    "Sector 66": {
+      "latitude_clean": 28.400901,
+      "longitude_clean": 77.05339
+    },
+    "Sector 67": {
+      "latitude_clean": 28.389589,
+      "longitude_clean": 77.055945
+    },
+    "Sector 68": {
+      "latitude_clean": 28.387501,
+      "longitude_clean": 77.042286
+    },
+    "Sector 69": {
+      "latitude_clean": 28.395495,
+      "longitude_clean": 77.032466
+    },
+    "Sector 70": {
+      "latitude_clean": 28.393001,
+      "longitude_clean": 77.017759
+    },
+    "Sector 71": {
+      "latitude_clean": 28.411988,
+      "longitude_clean": 77.023662
+    },
+    "Sector 72": {
+      "latitude_clean": 28.405355,
+      "longitude_clean": 77.035928
+    },
+    "Sector 76": {
+      "latitude_clean": 28.393356,
+      "longitude_clean": 76.992954
+    },
+    "Sector 79": {
+      "latitude_clean": 28.358011,
+      "longitude_clean": 76.972714
+    },
+    "Sector 81": {
+      "latitude_clean": 28.391188,
+      "longitude_clean": 76.949538
+    },
+    "Sector 82": {
+      "latitude_clean": 28.394827,
+      "longitude_clean": 76.962798
+    },
+    "Sector 82A": {
+      "latitude_clean": 28.38679,
+      "longitude_clean": 76.965924
+    },
+    "Sector 83": {
+      "latitude_clean": 28.396358,
+      "longitude_clean": 76.971615
+    },
+    "Sector 85": {
+      "latitude_clean": 28.407225,
+      "longitude_clean": 76.951418
+    },
+    "Sector 86": {
+      "latitude_clean": 28.398432,
+      "longitude_clean": 76.937039
+    },
+    "Sector 88A": {
+      "latitude_clean": 28.430719,
+      "longitude_clean": 76.950328
+    },
+    "Sector 89": {
+      "latitude_clean": 28.41871,
+      "longitude_clean": 76.947429
+    },
+    "Sector 90": {
+      "latitude_clean": 28.406504,
+      "longitude_clean": 76.932075
+    },
+    "Sector 92": {
+      "latitude_clean": 28.411967,
+      "longitude_clean": 76.914237
+    },
+    "Sector 93": {
+      "latitude_clean": 28.414481,
+      "longitude_clean": 76.93258
+    },
+    "Sector 95A": {
+      "latitude_clean": 28.423895,
+      "longitude_clean": 76.918652
+    },
+    "Sector 99": {
+      "latitude_clean": 28.454903,
+      "longitude_clean": 76.961908
+    },
+    "Sector-33 Sohna": {
+      "latitude_clean": 28.285918,
+      "longitude_clean": 77.070798
+    },
+    "Sohna": {
+      "latitude_clean": 28.286441,
+      "longitude_clean": 77.067486
+    }
+  }
+}
